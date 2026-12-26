@@ -1,0 +1,8 @@
+CLAUDE.local.md
+.claude/settings.local.json
+.claude/agent-memory-local/
+.env
+secrets/
+logs/
+output/draft.md
+reports/
